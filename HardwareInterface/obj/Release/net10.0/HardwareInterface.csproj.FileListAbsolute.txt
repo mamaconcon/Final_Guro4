@@ -1,0 +1,9 @@
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareInterface\bin\Release\net10.0\HardwareInterface.deps.json
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareInterface\bin\Release\net10.0\HardwareInterface.dll
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareInterface\bin\Release\net10.0\HardwareInterface.pdb
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareInterface\obj\Release\net10.0\HardwareInterface.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareInterface\obj\Release\net10.0\HardwareInterface.csproj.CoreCompileInputs.cache
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareInterface\obj\Release\net10.0\HardwareInterface.dll
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareInterface\obj\Release\net10.0\refint\HardwareInterface.dll
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareInterface\obj\Release\net10.0\HardwareInterface.pdb
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareInterface\obj\Release\net10.0\ref\HardwareInterface.dll

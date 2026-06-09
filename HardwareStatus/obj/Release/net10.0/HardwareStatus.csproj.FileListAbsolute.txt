@@ -1,0 +1,13 @@
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareStatus\bin\Release\net10.0\HardwareStatus.deps.json
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareStatus\bin\Release\net10.0\HardwareStatus.dll
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareStatus\bin\Release\net10.0\HardwareStatus.pdb
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareStatus\obj\Release\net10.0\HardwareStatus.csproj.AssemblyReference.cache
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareStatus\obj\Release\net10.0\HardwareStatus.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareStatus\obj\Release\net10.0\HardwareStatus.csproj.CoreCompileInputs.cache
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareStatus\obj\Release\net10.0\HardwareStatus.dll
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareStatus\obj\Release\net10.0\refint\HardwareStatus.dll
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareStatus\obj\Release\net10.0\HardwareStatus.pdb
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareStatus\obj\Release\net10.0\ref\HardwareStatus.dll
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareStatus\bin\Release\net10.0\HardwareInterface.dll
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareStatus\bin\Release\net10.0\HardwareInterface.pdb
+C:\Users\Gabriel Justol\sortware\BoholBusTicketing\HardwareStatus\obj\Release\net10.0\Hardware.A8A41646.Up2Date
